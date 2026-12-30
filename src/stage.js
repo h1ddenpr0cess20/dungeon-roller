@@ -15,10 +15,10 @@ import * as GFX from 'madness-engine/gfx';
 import { Renderer } from 'madness-engine/gfx/renderer';
 import { WebGLBackend } from 'madness-engine/gfx/webgl';
 import { WebGPUBackend } from 'madness-engine/gfx/webgpu';
-import { flicker } from 'madness-engine/scenery/dungeon';
+import { flicker } from 'madness-classics/scenery/dungeon';
 import { createView } from 'madness-engine/views/arcade';
-import { paintRoom as paintVault } from 'madness-engine/textures/rooms/vault';
-import { paintSky as paintBackdrop } from 'madness-engine/textures/skies/embers';
+import { paintRoom as paintVault } from 'madness-classics/textures/rooms/vault';
+import { paintSky as paintBackdrop } from 'madness-classics/textures/skies/embers';
 
 /** How far back the camera sits at zoom 1, and its lens. */
 export const LENS = Object.freeze({ distance: 13, fov: 36 });
