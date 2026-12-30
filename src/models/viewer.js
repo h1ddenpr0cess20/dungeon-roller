@@ -8,7 +8,7 @@
  */
 
 import * as GFX from 'madness-engine/gfx';
-import { paintRoom as paintVault } from 'madness-engine/textures/rooms/vault';
+import { paintRoom as paintVault } from 'madness-classics/textures/rooms/vault';
 import { createRenderer } from '../stage.js';
 import { createModel } from 'madness-engine/models/model';
 import { BUILT, standUp } from './looks.js';

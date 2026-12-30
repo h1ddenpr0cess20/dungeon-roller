@@ -1,8 +1,8 @@
 import { CAST } from './cast/index.js';
 import { createModel } from 'madness-engine/models/model';
-import { createBoulder } from 'madness-engine/characters/boulder';
-import { createEgg } from 'madness-engine/characters/egg';
-import { createSlime } from 'madness-engine/characters/slime';
+import { createBoulder } from 'madness-classics/characters/boulder';
+import { createEgg } from 'madness-classics/characters/egg';
+import { createSlime } from 'madness-classics/characters/slime';
 
 /**
  * Every creature, by name, ready to stand up in a scene: the sculpted ones
